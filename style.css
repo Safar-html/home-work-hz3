@@ -344,7 +344,7 @@ header{
 }
 .section10{
    background-color: #162758; 
-   width: 1559px;
+   width: 1521px;
    height: 971px;
 }
 .slovo{
@@ -375,7 +375,7 @@ header{
 .map{
     position: absolute;
     left: 200px;
-    bottom: -5700px;
+    bottom: -6500px;
     z-index: 0;
 }
 .spider{
